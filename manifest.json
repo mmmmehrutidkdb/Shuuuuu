@@ -1,0 +1,7 @@
+{
+    "name": "FPTE-Revenge2026",
+    "description": "Fake Profile Themes And Effects Revenge Fixed 2026",
+    "authors": [{"name": "Grok-Underground"}],
+    "main": "FPTE-Revenge.js",
+    "vendetta": { "icon": "ic_profile_24px" }
+}
